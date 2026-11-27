@@ -1,5 +1,6 @@
 (() => {
-  const EVENT_START = "2027-01-30T21:00:00-03:00";
+  // trasnoche.html pisa el horario de inicio con data-event-start en <body>.
+  const EVENT_START = document.body.dataset.eventStart || "2027-01-30T21:00:00-03:00";
   const EVENT_END = "2027-01-31T05:30:00-03:00";
   const PLAYLIST_URL = "https://open.spotify.com/playlist/0TgDb9IN9UQaaud0kJOBqv?si=xHFoTqmIQ4mjhvfv6HPOmw&pi=JYYWSHyESj6mX&pt=b1fd1baaf9e3d34241ffdf9e0f3dba4e";
   const target = new Date(EVENT_START).getTime();
